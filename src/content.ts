@@ -6,7 +6,7 @@ export const profile = {
   name:"B. M. Madhuchandra", role:"AI Automation Associate", company:"CFOVerse Consulting LLP", location:"Bengaluru, India",
   email:"bmmadhuchandra@gmail.com", github:"https://github.com/BMMrvce",
   linkedin:"https://www.linkedin.com/in/bmmadhuchandra/", site:"https://www.bmmadhuchandra.dev/",
-  intro:"As a client-facing lead developer, I build SaaS applications, integrate business systems and automate repetitive work."
+  intro:"I'm a client-facing lead developer at CFOVerse Consulting LLP, where I take SaaS applications from the first client conversation to release and automate the business workflows behind them. I also founded Tantravruksha Technologies, building and deploying websites for independent businesses."
 };
 export const current:Entry = {
   id:"saas", title:"Software Engineering", stage:"Current role", url:"index.html#saas",
