@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 376" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>Illustrative water dispenser D-014</title>
+<defs>
+ <pattern id="mesh" patternUnits="userSpaceOnUse" width="4" height="5" patternTransform="skewY(-24)"><path d="M0 1H3" stroke="#596374" stroke-width=".9"/></pattern>
+ <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M1 0v3" stroke="#647284" stroke-width=".55"/></pattern>
+ <linearGradient id="front" x2="1" y2=".2"><stop stop-color="#fdfdfb"/><stop offset=".42" stop-color="#f6f7f5"/><stop offset="1" stop-color="#e5e8e9"/></linearGradient>
+ <linearGradient id="side" x2="1" y2=".5"><stop stop-color="#c8cfd5"/><stop offset=".5" stop-color="#e4e7e8"/><stop offset="1" stop-color="#d4dadd"/></linearGradient>
+ <g id="louvre" stroke="#36414e" stroke-width="1.15"><path d="M172 274l41-19v2l-41 19Z" fill="#89939e"/><path d="M172 277l41-19" stroke="#fff"/></g>
+ <g id="tap" stroke="#253340" stroke-width="1.3">
+ <path d="M0 0l6-3 15 3-6 3Z" fill="#f6f8f8"/>
+ <path d="M0 0v14l15 3V3Z" fill="#d0d6da"/><path d="M15 17l6-3V0l-6 3Z" fill="#8995a0"/>
+ <path d="M4 15v5q4 3 8 1v-4M1 3l12 2" fill="#d9dfe4"/>
+ </g>
+ <g id="screw" stroke="#535c66" stroke-width=".75" fill="#f1f2ef"><circle r="1.65"/><path d="m-.6.4 1.2-1"/></g>
+</defs>
+<g stroke="#a2afbb" stroke-width=".8" stroke-dasharray="3 4">
+ <path d="M7 66 121 14M158 5l-15 6M104 15l158 36M13 325l203 43M122 372l139-63M33 41v302M222 19v317M159 46v320"/>
+</g>
+<g fill="#283746" fill-opacity=".08"><path d="m24 325 137 31 95-45-131-26Z"/><path d="m41 324 117 26 76-37-111-24Z" fill-opacity=".12"/></g>
+<g stroke="#25303d" stroke-width="1.5">
+ <path d="m47 310 1 14 13 3 6-4v-13m66 18v15l14 3 5-5v-13m48-28v14l10 2 6-4v-15" fill="#596573"/>
+ <path d="M37 303v14l122 27 60-29v-15" fill="#939eaa"/>
+ <path d="m37 310 122 27v7m0-7 60-29"/>
+ <path d="m33 57 126 27v253L33 310Z" fill="url(#front)"/>
+ <path d="m159 84 63-29v252l-63 30Z" fill="url(#side)"/>
+ <path d="m164 82v250m53-273v249M159 112l63-29M159 217l63-30" stroke-width=".85" stroke="#525f6e"/>
+ <path d="M32 54 94 25l128 27-63 30Z" fill="#fbfbf9"/>
+ <path d="m32 54 127 28 63-30v7l-63 30L32 61Z" fill="#d0d6dc"/>
+ <path d="m42 54 53-24 117 24-53 25Z" stroke-width=".7" stroke="#697481"/>
+ <path d="m32 61 127 28v27L33 89Z" fill="url(#front)"/>
+ <path d="m33 89 126 27v102L33 190Z" fill="#d1d8dc"/>
+ <path d="m44 101 103 23v78L44 180Z" stroke="#535e69" fill="#aeb8c0"/>
+ <path d="m44 101 19 12 84 18v56L63 169l-19 10Z" fill="#d6dcdf" stroke-width=".9"/>
+ <path d="M63 113v56m0 0 84 18" stroke-width=".85"/>
+ <path d="m44 101 103 23v8l-84-18Z" fill="#929da6"/>
+ <path d="m43 179 20-10 85 18-19 10Z" fill="#fbfcf9"/>
+ <path d="m50 179 14-7 77 16-13 6Z" fill="url(#hatch)" stroke-width=".7"/>
+ <path d="m44 180 86 18 17-8v10l-17 8-86-19Z" fill="#f6f6f4"/>
+ <path d="M130 198v10"/>
+ <use href="#tap" x="71" y="117"/><use href="#tap" x="114" y="126"/>
+ <path d="M33 191l126 27v116L33 307Z" fill="url(#front)"/>
+ <path d="M38 197l116 25v105L38 303ZM45 301l104 22" stroke="#667381" stroke-width=".7"/>
+ <path d="m34 92 125 27M43 202v92" stroke="white" stroke-width="1"/>
+ <g stroke-width=".8"><path d="m172 121 40-19v50l-40 19Z" fill="url(#mesh)"/><path d="m170 119 44-21v56l-44 21Z" stroke="#72808e"/></g>
+ <use href="#louvre"/><use href="#louvre" y="6"/><use href="#louvre" y="12"/><use href="#louvre" y="18"/><use href="#louvre" y="24"/><use href="#louvre" y="30"/><use href="#louvre" y="36"/>
+ <g transform="matrix(1 -.47 0 1 175 212)" stroke-width=".75"><rect width="29" height="21" rx="1" fill="#fcfcfa"/><path d="M3 4h9M3 7h14M3 15h23M3 18h23"/><rect x="19" y="3" width="7" height="8" fill="#465261"/></g>
+ <g fill="#ebedee" stroke-width=".9"><path d="m48 70 22 5v10l-22-5Z"/><path d="m50 73 16 3m-16 0 12 3"/></g>
+ <use href="#screw" x="44" y="205"/><use href="#screw" x="147" y="227"/><use href="#screw" x="44" y="297"/><use href="#screw" x="148" y="319"/>
+ <path d="M106 82l36 8v12l-36-8Z" fill="#214ac4" stroke="#163ba3"/>
+ <path d="m111 87 9 2m-9 1 5 1m17 2 .1 0m4 1 .1 0" stroke="#fff" stroke-width="1.6"/>
+</g>
+<g fill="none" stroke="#214ac4" stroke-width="1"><circle cx="124" cy="91" r="2.8" fill="#f8f8f5"/><path d="M127 91h44l39-56h57"/><circle cx="265" cy="35" r="2.6" fill="#214ac4"/><path d="M190 215h73"/><circle cx="190" cy="215" r="2.4" fill="#f8f8f5"/><path d="M263 212v6"/></g>
+<g font-family="monospace" font-size="11" fill="#214ac4"><text x="211" y="28">D-014</text></g>
+</svg>

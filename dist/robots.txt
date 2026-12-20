@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.bmmadhuchandra.dev/sitemap.xml

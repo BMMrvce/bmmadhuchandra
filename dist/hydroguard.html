@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HydroGuard — Who needs to see what when a dispenser needs service?</title><meta name="description" content="Follow a dispenser from its QR code to a technician’s work queue.">
+<meta name="theme-color" content="#f8f8f5"><link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.bmmadhuchandra.dev/hydroguard.html"><meta property="og:url" content="https://www.bmmadhuchandra.dev/hydroguard.html">
+<meta property="og:type" content="website"><meta property="og:title" content="HydroGuard — Who needs to see what when a dispenser needs service?">
+<meta property="og:description" content="Follow a dispenser from its QR code to a technician’s work queue.">
+<meta property="og:image" content="https://www.bmmadhuchandra.dev/assets/cover-hydroguard.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"B. M. Madhuchandra","url":"https://www.bmmadhuchandra.dev/","jobTitle":"AI Automation Associate","worksFor":{"@type":"Organization","name":"CFOVerse Consulting LLP"},"sameAs":["https://github.com/BMMrvce","https://www.linkedin.com/in/bmmadhuchandra/"],"knowsAbout":["SaaS development","Business process automation","Full-stack development","Zoho Books","Zoho Inventory","Data reconciliation"]}</script><link rel="stylesheet" href="style.css"><script src="contact.js" defer></script></head><body id="top"><a href="#content" class="skip">Skip to content</a><header class="mast"><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="B M Madhuchandra home">BMM<span>.</span></a>
+  <nav aria-label="Primary"><a href="index.html#experience">Experience</a><a class="nav-projects" href="projects.html">Projects</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <a class="resume" href="assets/Madhuchandra-Resume.pdf" download="Madhuchandra-Resume.pdf" aria-label="Download résumé (PDF)">Résumé<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+</div></header><main id="content"><article class="wrap case"><div class="case-top"><a href="projects.html#educational" class="text-link"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M20 12H4m6-6-6 6 6 6"/></svg> Educational projects</a><span class="date">Industrial IoT</span></div>
+    <div class="case-title"><div class="kicker">HydroGuard</div><h1>Who needs to see what when a dispenser needs service?</h1><p>I built a maintenance system for National Process Automation in Bengaluru. A dispenser’s service history stays with the device, even when the technician changes.</p></div>
+    <div class="drawing-panel hydroguard"><ol class="sequence"><li><svg width="50" height="50" viewBox="0 0 56 56" stroke="currentColor" fill="none" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 9h12v12H9zm26 0h12v12H35zM9 35h12v12H9zM15 15h.5M41 15h.5M15 41h.5M28 9v11m0 6h8v7h6v-6h5M9 28h12m7 5v14h5m5-7v7h9v-8M3 16V3h13m24 0h13v13M3 40v13h13m24 0h13V40"/></svg><span>Scan device</span></li><li><svg width="50" height="50" viewBox="0 0 56 56" stroke="currentColor" fill="none" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 12h-4v40h36V12h-5M19 6h18v11H19zM24 6V3h8v3M19 26h18M19 34h18m-18 8h10"/></svg><span>Read history</span></li><li><svg width="50" height="50" viewBox="0 0 56 56" stroke="currentColor" fill="none" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h46v11a6 6 0 0 0 0 12v10H5V35a6 6 0 0 0 0-12zM35 12v5m0 6v4m0 6v4m0 4v4M14 28l5 5 9-10"/></svg><span>Assign ticket</span></li></ol></div>
+    <div class="reading"><h2>Start with the dispenser</h2>
+    <p>A technician called to a site needs to know whether this machine has had the same problem before. I made the dispenser the starting point. Scanning its QR code identifies the unit and brings its service history into reach.</p>
+    <h2>Keep the record together</h2>
+    <p>Take the sample record below. Dispenser D-014 has low flow and its filter was replaced on 12 November. A technician looking at ticket T-027 needs both pieces of information before deciding what to inspect.</p>
+    <p>An administrator needs to know whether anyone has taken the ticket. In that view, I show who has the assignment and whether the visit is still open. The ticket stays linked to D-014, so a handover keeps the service history intact.</p>
+    <figure class="field" id="demo">
+  <div class="field-body">
+    <div class="drawing"><img width="280" height="376" src="assets/dispenser.svg" alt="Line drawing of a sample water dispenser labelled D-014."></div>
+    <div class="record">
+      <div class="paper-head"><span>Service record</span><span class="mono">Sample</span></div>
+      <fieldset class="switch">
+        <legend class="sr">View the service record as</legend>
+        <input id="tech" type="radio" name="role" checked><label for="tech">Technician</label>
+        <input id="admin" type="radio" name="role"><label for="admin">Administrator</label>
+      </fieldset>
+      <dl class="ids"><div><dt>Device</dt><dd>D-014</dd></div><div><dt>Ticket</dt><dd>T-027</dd></div></dl>
+      <div aria-live="polite" aria-atomic="true">
+        <dl class="technical"><div><dt>Reported issue</dt><dd>Low water flow</dd></div><div><dt>Last service</dt><dd>12 Nov · Filter replaced</dd></div></dl>
+        <dl class="admin"><div><dt>Assigned to</dt><dd>Service team B</dd></div><div><dt>Ticket status</dt><dd>Open · Visit pending</dd></div></dl>
+      </div>
+    </div>
+  </div>
+  <figcaption><span>HydroGuard · Illustrative service record</span><span>Sample data</span></figcaption>
+  </figure>
+    <h2>Separate views and permissions</h2>
+    <p>Showing every field would make it easier to build one screen, but harder to find the next action. I split the interface by role and used access checks for the underlying records. Changing the visible fields alone would leave the data exposed.</p>
+    <h2>What the demo covers</h2>
+    <p>The public demo documents device records, maintenance history and ticket assignment. It uses React and TypeScript with a Deno and Hono backend, Supabase Auth and PostgreSQL. These details describe the demo version. The example on this site uses fictional data.</p>
+<div class="case-end"><div class="links"></div><a class="text-link" href="projects.html">All projects <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></div>
+  </article></main><footer id="contact"><div class="wrap">
+  <div class="chapter connect"><div class="chapter-label"><h2>Get in touch</h2></div><div>
+    <p>Have a software problem you’d like to discuss?</p>
+    <div class="address"><a href="mailto:bmmadhuchandra@gmail.com">bmmadhuchandra@gmail.com</a><button type="button" class="copy" title="Copy email address" aria-label="Copy email address" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H5A2.5 2.5 0 0 0 2.5 5v9A1.5 1.5 0 0 0 4 15.5h1"/></svg></button></div>
+    <div class="feedback" role="status"></div>
+    <div class="links"><a class="text-link" href="https://github.com/BMMrvce">GitHub <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="text-link" href="https://www.linkedin.com/in/bmmadhuchandra/">LinkedIn <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="resume" href="assets/Madhuchandra-Resume.pdf" download="Madhuchandra-Resume.pdf" aria-label="Download résumé (PDF)">Résumé<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div>
+  </div></div>
+  <div class="base"><span>© 2026 B. M. Madhuchandra</span><a href="#top">Back to top ↑</a></div>
+</div></footer></body></html>

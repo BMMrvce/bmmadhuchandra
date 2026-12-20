@@ -1,0 +1,14 @@
+{
+  "name": "madhuchandra-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "node build.ts",
+    "offline": "node build.ts --offline",
+    "test": "node --test check.test.mjs",
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1 --directory dist"
+  }
+}
